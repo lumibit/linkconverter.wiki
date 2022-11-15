@@ -20,12 +20,10 @@ Edit the link and paste the correct one again into the field (see above).
 We're working on a solution to create the best user experience working within the outlook app. 
 
 # Lumibit Support Center
-<img width="1124" alt="image" src="https://user-images.githubusercontent.com/86415026/201992148-490ea7fa-eac8-4766-9537-55fec56609ad.png">
-
 
 Get assistance for general questions, problems with applications or provide feedback easily. 
 
-[Lumibit Support Center](https://lumibit.atlassian.net/servicedesk/customer/portal/1/group/3)
+[![Foo](https://user-images.githubusercontent.com/86415026/201992148-490ea7fa-eac8-4766-9537-55fec56609ad.png)](https://lumibit.atlassian.net/servicedesk/customer/portal/1/group/3)
 
 
 
