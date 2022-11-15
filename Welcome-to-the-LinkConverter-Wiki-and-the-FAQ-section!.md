@@ -21,7 +21,7 @@ We're working on a solution to create the best user experience working within th
 
 # Lumibit Support Center
 
-Get assistance for general questions, problems with applications or provide feedback easily. 
+Get assistance for general questions, problems with applications or provide feedback easily in our [Support Center](https://lumibit.atlassian.net/servicedesk/customer/portal/1/group/3). 
 
 [![Foo](https://user-images.githubusercontent.com/86415026/201992148-490ea7fa-eac8-4766-9537-55fec56609ad.png)](https://lumibit.atlassian.net/servicedesk/customer/portal/1/group/3)
 
