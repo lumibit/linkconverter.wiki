@@ -1,8 +1,16 @@
+# Functions
 
-## Send Windows Links via Outlook
+## Drive Letter Mapping
+Define your own rules for incoming Windows links, for example from mounted paths. The priority will match from top to bottom.
+
+<img width="685" alt="image" src="https://user-images.githubusercontent.com/86415026/201988777-15b90c68-5589-4d66-aeec-b45220d0446b.png">
+
+
+# FAQs
+## How can I send Windows Links via Outlook?
 Problems can arise if the inserted Windows link is sent via Outlook. Outlook wants to be “clever” here and tries to (partially) convert the link again. The WIN link that you copy from the LC is therefore functional, but will be corrupted by Outlook.
 
-## Example:
+### Example:
 ![image](https://user-images.githubusercontent.com/86415026/201664644-bdfe674a-8cdf-478f-8311-184c59cb147f.png)
 
 
