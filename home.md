@@ -1,4 +1,4 @@
-# Functions
+# Welcome to the LinkConverter Wiki and FAQ section!
 
 ## Drive Letter Mapping
 Define your own rules for incoming Windows links, for example from mounted paths. The priority will match from top to bottom.
