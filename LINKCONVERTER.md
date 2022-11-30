@@ -1,4 +1,3 @@
-# LINKCONVERTER
 Use Windows style Links on macOS.  
 
 <br />  
